@@ -1,0 +1,224 @@
+* {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    /* TODO: Set box-sizing to border-box */
+    box-sizing: border-box;
+
+    scroll-behavior: smooth;
+}
+
+header {
+    background-color: #f0f0f0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px;
+}
+
+.logo {
+    /* TODO: Remove underline from logo text */
+    text-decoration: none;
+
+    color: #3a6cf4;
+    
+    /* TODO: Transform text to uppercase */
+    text-transform: uppercase;
+
+    font-weight: 700;
+    font-size: 1.8em;
+}
+
+.navigation a {
+    color: #3a6cf4;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    padding-left: 30px;
+}
+
+/* TODO: Add hover effect to navigation links to change color to #601cfc */
+.navigation a:hover{
+color: #601cfc;
+    
+}
+
+
+
+section {
+    padding: 100px 200px;
+}
+
+.main {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    /* TODO: Set background image to images/background.png  with no repeat */
+    background-image: url(./images/background.png);
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.main h2 {
+    color: #fff;
+    font-size: 1.4em;
+    font-weight: 500;
+}
+
+.main h2 span {
+    display: inline-block;
+    /* TODO: Add margin-top of 10px */
+    margin-top: 10px;
+
+
+    color: #4e9eff;
+    font-size: 3em;
+    font-weight: 600;
+}
+
+.main h3 {
+    color: #fff;
+    font-size: 2em;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    /* TODO: Add margin-bottom of 30px */
+    margin-bottom: 30px;
+
+}
+
+.main-btn {
+    color: #fff;
+    background-color: #3a6cf4;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 600;
+    /* TODO: Display as inline-block */
+    display: inline-block ;
+
+    padding: 0.9375em 2.1875em;
+    letter-spacing: 1px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    /* TODO: Add transition effect of 0.3s for all properties */
+
+}
+
+.main-btn:hover {
+    background-color: #0a49f6;
+    /* TODO: transform scale(1.1) on hover */
+
+}
+
+
+.social-icons a {
+    color: #fff;
+    font-size: 1.7em;
+    padding-right: 30px;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    color: #3a6cf4;
+    font-size: 2.2em;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.content {
+    /* TODO: Use flexbox to layout the content */
+    
+    justify-content: center;
+    
+    /* TODO: Flex dtirection to row */
+
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #fff;
+    width: 21.25em;
+    box-shadow: 0 5px 25px rgba(1 1 1 / 15%);
+    
+    /* TODO: Add border radius of 10px */
+
+    padding: 25px;
+    margin: 15px;
+    transition: 0.7s ease;
+}
+
+/* TODO: Add hover effect to scale the card to 1.1 */
+
+.card .icon {
+    color: #3a6cf4;
+    font-size: 8em;
+    text-align: center;
+}
+
+.info {
+    /* TODO: Center the text alignment */
+
+}
+
+.info h3 {
+    color: #3a6cf4;
+    font-size: 1.2em;
+    /* TODO: Increase font weight to 700 */
+
+    /* TODO: Add margin of 10px */
+
+}
+
+
+@media (max-width:1023px){
+    header{
+        padding: 12px 20px;
+    }
+
+    /* TODO: Reduce padding-left of navigation links to 10px */
+
+    .title{
+        font-size: 1.8em;
+    }
+
+    /* TODO: Section padding to 80px 20px */
+
+    .main-content h2{
+        font-size: 1em;
+    }
+
+    .main-content h3{
+        font-size: 1.6em;
+    }
+
+    .content{
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
+@media (max-width:641px){
+    body{
+        font-size: 12px;
+    }
+
+    .main-content h2{
+        font-size: 0.8em;
+    }
+
+    .main-content h3{
+        font-size: 1.4em;
+    }
+}
+
+@media (max-width:390px){
+    body{
+        font-size: 10px;
+    }
+}
